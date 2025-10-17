@@ -37,6 +37,6 @@ function Get-IOCFromWebPage {
         return $null
     }
 }
-# Example usage:
+# usage:
 $iocs = Get-IOCFromWebPage
 $iocs | Format-Table -AutoSize
