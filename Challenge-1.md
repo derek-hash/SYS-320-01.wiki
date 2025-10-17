@@ -1,8 +1,7 @@
 function Get-IOCFromWebPage {
     param(
         [string]$Url = "http://10.0.17.47/IOC.html"
-    )
-    
+    )  
     try {
         # Fetch the web page content
         $response = Invoke-WebRequest -Uri $Url -UseBasicParsing
@@ -35,7 +34,6 @@ function Get-IOCFromWebPage {
         return $null
     }
 }
-
 # Example usage:
 $iocs = Get-IOCFromWebPage
 $iocs | Format-Table -AutoSize
